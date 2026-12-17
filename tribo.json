@@ -1,0 +1,20 @@
+{
+  "nome": "Tribo MaterialCraft",
+  "versao": "0.5.1",
+  "categoria": "Criação",
+  "descricao": "Criação de materiais procedurais em WebAssembly (Canvas), integrada ao Saci.",
+  "licenca": "MIT OR Apache-2.0",
+  "schema": 1,
+  "uuid": "b2609a04-d6dc-5f9c-90f7-c244cda81bf0",
+  "id": "tribo-os--b2609a04d6dc5f9c90f7c244cda81bf0",
+  "icone": "icon.svg",
+  "entrada": "index.html",
+  "tipo": "web",
+  "modulo": null,
+  "servicos": [],
+  "dependencias": [],
+  "permissoes": [],
+  "mimeTypes": [
+    "image/png"
+  ]
+}

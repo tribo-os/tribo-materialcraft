@@ -1,0 +1,7 @@
+{
+  "nome": "Tribo MaterialCraft",
+  "versao": "0.5.1",
+  "categoria": "Criação",
+  "descricao": "Criação de materiais procedurais em WebAssembly (Canvas), integrada ao Saci.",
+  "licenca": "MIT OR Apache-2.0"
+}
